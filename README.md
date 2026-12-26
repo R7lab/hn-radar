@@ -5,6 +5,7 @@
 [![MCP 2025-03-26](https://img.shields.io/badge/MCP-2025--03--26-0ea5e9)](https://r7ai.xyz/hn/api/mcp)
 [![GHCR Multi-Arch](https://img.shields.io/badge/GHCR-amd64%20%7C%20arm64-334155)](https://github.com/R7lab/hn-radar/pkgs/container/hn-radar)
 [![Zero Dependencies](https://img.shields.io/badge/deps-Python%203.12%20stdlib-22c55e)](#)
+[![Glama MCP Server](https://glama.ai/mcp/servers/R7lab/hn-radar/badges/score.svg)](https://glama.ai/mcp/servers/R7lab/hn-radar)
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-r7lab-hn-radar-55bd52d9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-r7lab-hn-radar-55bd52d9)
 
 
@@ -74,6 +75,12 @@ Claude Desktop / Cursor MCP config:
   }
 }
 ```
+
+### Try Online on Glama
+
+View the HN-Radar MCP server listing on [Glama (`R7lab/hn-radar`)](https://glama.ai/mcp/servers/R7lab/hn-radar) to:
+- Browse all 3 MCP tools, schemas, and the live quality score badge.
+- Test the server online before installing using [Glama MCP Inspector](https://glama.ai/mcp/inspector).
 
 ### MCP Tools
 
