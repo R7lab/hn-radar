@@ -1,0 +1,57 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.R7lab/hn-radar",
+  "title": "HN-Radar: Hacker News Search, Feeds & Who Is Hiring",
+  "description": "Zero-key Hacker News feeds, Algolia search, comment trees & structured Who Is Hiring leads.",
+  "version": "1.0.0",
+  "websiteUrl": "https://r7ai.xyz/hn",
+  "repository": {
+    "url": "https://github.com/R7lab/hn-radar",
+    "source": "github",
+    "id": "1511972564"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/R7lab/r7lab-mcp-actors/main/assets/r7lab-logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/r7lab/hn-radar:1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://r7ai.xyz/hn/api/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "freeTier": "Free zero-key remote MCP via https://r7ai.xyz/hn/api/mcp (15 calls/hr) or unlimited local Docker stdio",
+      "categories": [
+        "hacker-news",
+        "tech-news",
+        "search",
+        "jobs",
+        "recruiting",
+        "developer-tools",
+        "research",
+        "osint"
+      ],
+      "tools": [
+        "get_hn_feed_and_search: Fetch live Hacker News Firebase feeds (top, best, new, ask, show, jobs) or run full-text Algolia HN search filtered by tags, minimum points, sort order, and recency",
+        "extract_hn_who_is_hiring: Auto-discover the latest monthly 'Ask HN: Who is hiring?' thread (or a specified month) and extract structured job leads with company, location, remote/onsite/hybrid/visa flags, salary hint, roles, emails, and URLs",
+        "get_hn_comment_tree: Fetch and flatten the recursive comment tree for any Hacker News story or comment ID in depth-first reading order with nesting depth, author, cleaned plain text, and reply counts"
+      ]
+    }
+  }
+}

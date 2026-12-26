@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hn-radar"
+version = "1.0.0"
+description = "Zero-key Hacker News feeds, Algolia search, comment trees & structured Who Is Hiring leads — pure-stdlib CLI & MCP 2025-03-26 Server."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = []
+authors = [
+    { name = "R7Lab" }
+]
+keywords = [
+    "hacker-news",
+    "hn",
+    "algolia",
+    "firebase",
+    "who-is-hiring",
+    "jobs",
+    "tech-news",
+    "comments",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "python",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.scripts]
+hn-radar = "hn_radar:main"
+hn-radar-mcp = "hn_radar:main_stdio"
+
+[project.urls]
+Homepage = "https://r7ai.xyz/hn"
+Repository = "https://github.com/R7lab/hn-radar"
+Issues = "https://github.com/R7lab/hn-radar/issues"
+
+[tool.setuptools]
+py-modules = ["hn_client", "hn_radar"]
