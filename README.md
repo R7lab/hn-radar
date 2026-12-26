@@ -5,6 +5,8 @@
 [![MCP 2025-03-26](https://img.shields.io/badge/MCP-2025--03--26-0ea5e9)](https://r7ai.xyz/hn/api/mcp)
 [![GHCR Multi-Arch](https://img.shields.io/badge/GHCR-amd64%20%7C%20arm64-334155)](https://github.com/R7lab/hn-radar/pkgs/container/hn-radar)
 [![Zero Dependencies](https://img.shields.io/badge/deps-Python%203.12%20stdlib-22c55e)](#)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-r7lab-hn-radar-55bd52d9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-r7lab-hn-radar-55bd52d9)
+
 
 **Zero-Key Hacker News Feeds, Algolia Full-Text Search, Recursive Comment Trees & Structured "Ask HN: Who is hiring?" Job Leads — Pure Python 3.12 Stdlib (Zero Pip Dependencies), CLI & MCP `2025-03-26` Server.**
 
